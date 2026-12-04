@@ -119,17 +119,6 @@ prisma/       Database schema and migrations
 scripts/      Operational scheduler scripts
 ```
 
-## Documentation
-
-- [`DASHBOARD_SPEC.md`](./DASHBOARD_SPEC.md): dashboard specification
-- [`USER_FLOWS.md`](./USER_FLOWS.md): user flows
-- [`UI_GUIDELINES.md`](./UI_GUIDELINES.md): visual and accessibility guidelines
-- [`COMPONENTS_AND_STATES.md`](./COMPONENTS_AND_STATES.md): UI components and states
-- [`ACCEPTANCE_CRITERIA.md`](./ACCEPTANCE_CRITERIA.md): acceptance criteria
-- [`TASK.md`](./TASK.md): implementation task list
-- [`DEPLOYMENT.md`](./DEPLOYMENT.md): Linux server deployment and scheduler setup
-- [`SETUP_DARI_NOL.md`](./SETUP_DARI_NOL.md): Windows setup with Cloudflare Tunnel
-
 ## Security
 
 - Never commit `.env`, API keys, passwords, session secrets, or Threads tokens.
